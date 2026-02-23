@@ -1,0 +1,45 @@
+
+h1 {
+    text-aling: center;
+    color: #444;
+    font-size: 2rem;
+    text-align: center;
+}
+
+header p {
+    text-align:center;
+    color: red;
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+.container-imagem {
+    display: flex;
+    justify-content: center;
+}
+
+div img {
+    width: 100%;
+    max-width: 95%;
+    height: 550px;
+    border-radius: 8px;
+}
+
+.ingredientes h3 {
+    color: red;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.preparo h3{
+    color: red;
+    text-decoration: underline;
+}
+
+.preparo ul, li{
+    list-style: none;
+    list-style-type: none;
+    padding: 0.5rem;
+    color: #444;
+    font-size: 1.1rem;
+}
